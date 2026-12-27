@@ -1,0 +1,13 @@
+{
+  "name": "fatepal-bodygraph",
+  "version": "1.0.0",
+  "description": "Offline Human Design gate, channel and center graph analysis for two activation sets.",
+  "type": "module",
+  "exports": "./index.js",
+  "bin": { "fatepal-bodygraph": "./cli.js" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "repository": "github:PRCrecluse/fatepal-bodygraph",
+  "keywords": ["human-design", "bodygraph", "graph", "gates"],
+  "license": "MIT"
+}
