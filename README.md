@@ -1,5 +1,7 @@
 # FatePal 身体图通道分析器
 
+[English usage guide](README.en.md)
+
 给定人格和设计两列闸门号，找出哪些通道接通、哪些只亮了一端，以及动力中心经过哪些通道抵达喉咙。适合核对两份排盘结果、为身体图着色，也可作为离线工具的计算模块。
 
 本项目沿用 [FatePal 人类图页面](https://fatepal.ai/tools/human-design)公开说明的结构判定方法，以独立编写的图遍历实现。只处理闸门号，不接收出生资料，不计算天体、黄经、人格或设计时刻。类型是这套传统解释体系中的结构标签，不能用来验证人的性格或预测事件。
@@ -99,3 +101,7 @@ node --test
 ## 获取源码与维护
 
 [下载 v1.0.0 源码](https://github.com/PRCrecluse/fatepal-bodygraph/archive/refs/tags/v1.0.0.zip) 并解压后，在根目录运行 `node --test`。源码使用 [MIT 许可](LICENSE)。欢迎按[贡献说明](CONTRIBUTING.md)提交可复现的合成样例。
+
+## 把通道结果交给本地助手
+
+使用 [FatePal MCP](https://github.com/PRCrecluse/fatepal-mcp) 的 `trace_channels`，传入示例中的两列闸门，再核对 1-8 与 2-14 两条通道。更多输入检查见[开发工具目录](https://github.com/PRCrecluse/fatepal-devkit)。
